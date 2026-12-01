@@ -1,3 +1,5 @@
+#This is hamish and this is the github project lab instruction thing
+
 # Player2.py
 #
 # author: Stephen Adams
